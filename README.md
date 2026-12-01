@@ -1,5 +1,5 @@
 # Retail Sales & Profit Command Center
-![Dashboard Overview](dashboard_overview.jpg
+![Dashboard Overview](dashboard_overview.jpg)
 
 An end-to-end retail data analytics project demonstrating data cleaning, querying, automation, and interactive dashboard reporting across **Excel/Power Query**, **SQL (SQLite)**, **Python (pandas)**, and **Power BI**.
 
