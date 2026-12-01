@@ -1,0 +1,9 @@
+Order_ID,Order_Date,Region,Category,Unit_Price,Quantity,Discount_Pct,Net_Sales
+ORD-101,01-02-2026,South,Electronics,15000,2,0.1,27000
+ORD-102,02-02-2026,North,Office Supplies,500,8,0,4000
+ORD-103,04-02-2026,South,Furniture,9000,1,0.05,8550
+ORD-104,06-02-2026,East,Electronics,15000,1,0,15000
+ORD-105,08-02-2026,West,Furniture,12000,2,0.15,20400
+ORD-106,10-02-2026,North,Office Supplies,400,15,0.05,5700
+ORD-107,12-02-2026,South,Electronics,3000,3,0,9000
+ORD-108,15-02-2026,East,Office Supplies,750,6,0.1,4050
