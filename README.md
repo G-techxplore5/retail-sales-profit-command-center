@@ -1,13 +1,14 @@
 # Retail Sales & Profit Command Center
+![Dashboard Overview](dashboard_overview.jpg)
 
 An end-to-end retail data analytics project demonstrating data cleaning, querying, automation, and interactive dashboard reporting across **Excel/Power Query**, **SQL (SQLite)**, **Python (pandas)**, and **Power BI**.
 
 ## Project Structure
-- `data_raw/` — Original raw sales dataset (`sales_orders_raw.xlsx`)
-- `data_clean/` — Cleaned Excel and CSV outputs (`sales_orders_clean.xlsx`, `sales_orders_clean.csv`)
-- `sql/` — SQLite database (`retail_analytics.db`) and category summary query (`category_summary.sql`)
-- `python/` — Automation script (`analyze_sales.py`) and exported category summary (`category_summary_python.csv`)
-- `retail_sales_dashboard.pbix` & `dashboard_overview.png` — Interactive Power BI dashboard and visual snapshot
+- `data_raw/` â€” Original raw sales dataset (`sales_orders_raw.xlsx`)
+- `data_clean/` â€” Cleaned Excel and CSV outputs (`sales_orders_clean.xlsx`, `sales_orders_clean.csv`)
+- `sql/` â€” SQLite database (`retail_analytics.db`) and category summary query (`category_summary.sql`)
+- `python/` â€” Automation script (`analyze_sales.py`) and exported category summary (`category_summary_python.csv`)
+- `retail_sales_dashboard.pbix` & `dashboard_overview.png` â€” Interactive Power BI dashboard and visual snapshot
 
 ## Workflow & Tools
 1. **Excel & Power Query:** Standardized text casing (`Region`, `Category`), enforced data types, calculated `Net_Sales`, and validated totals via PivotTable.
